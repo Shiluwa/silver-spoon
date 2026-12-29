@@ -1,0 +1,12 @@
+{
+  "name": "bulk-sms",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Bulk SMS website that sends through a SIM card in an Android phone",
+  "type": "module",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server.js",
+    "test": "node --disable-warning=ExperimentalWarning --test"
+  }
+}
